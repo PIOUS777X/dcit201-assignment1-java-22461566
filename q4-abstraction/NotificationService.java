@@ -1,5 +1,4 @@
-Name: Hafiz Alhassan  Student ID: 22461566 
-  Question 4
+// Name: Hafiz Alhassan | Student ID: 22461566 | Question 4
 import java.util.ArrayList;
 import java.util.List;
 
