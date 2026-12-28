@@ -1,5 +1,4 @@
-Name: Hafiz Alhassan  Student ID: 22461566 
-Question 4
+// Name: Hafiz Alhassan | Student ID: 22461566 | Question 4
 public class EmailNotification extends Notification implements Schedulable {
     public EmailNotification(String recipient, String message) {
         super(recipient, message);
