@@ -1,5 +1,4 @@
-Name: Hafiz Alhassan Student ID: 22461566 
-  Question 2
+// Name: Hafiz Alhassan | Student ID: 22461566 | Question 2
 public class Trotro extends Vehicle {
     private String route;
 
