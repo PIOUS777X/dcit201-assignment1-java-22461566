@@ -1,5 +1,4 @@
-Name: Hafiz Alhassan  Student ID: 22461566 
-  Question 1
+// Name: Hafiz Alhassan | Student ID: 22461566 | Question 1
 public class MoMoWallet {
     public static final double DAILY_LIMIT = 5000.0;
 
