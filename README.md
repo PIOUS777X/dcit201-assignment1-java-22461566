@@ -1,7 +1,7 @@
 DCIT 201 Assignment 1
 
- Name: 22461566
- Student ID: YOUR ID
+ Name: Hafiz Alhassan
+ Student ID: 22461566
  Repository: https://github.com/PIOUS777X/dcit201-assignment1-java-22461566
 
 
