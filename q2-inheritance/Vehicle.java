@@ -1,5 +1,4 @@
-Name: Hafiz Alhassan  Student ID: 22461566 
-  Question 2
+// Name: Hafiz Alhassan | Student ID: 22461566 | Question 2
 public class Vehicle {
     public static final double RATE_PER_KM = 1.50;
 
