@@ -1,5 +1,4 @@
- Name: Hafiz Alhassan  Student ID: 22461566 
-   Question 3
+// Name: Hafiz Alhassan | Student ID: 22461566 | Question 3
 public class Payroll {
     public static double totalPayroll(Employee[] staff) {
         double total = 0;
