@@ -1,5 +1,4 @@
- Name: Hafiz Alhassan  Student ID: 22461566 
-   Question 3
+// Name: Hafiz Alhassan | Student ID: 22461566 | Question 3
 public class PayrollTest {
     public static void main(String[] args) {
         Employee[] staff = {
