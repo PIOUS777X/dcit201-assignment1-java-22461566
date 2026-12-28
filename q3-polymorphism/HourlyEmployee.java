@@ -1,5 +1,4 @@
- Name: Hafiz Alhassan  Student ID: 22461566 
-   Question 3
+// Name: Hafiz Alhassan | Student ID: 22461566 | Question 3
 public class HourlyEmployee extends Employee {
     private double hourlyRate;
     private double hoursWorked;
