@@ -1,5 +1,4 @@
-Name: Hafiz Alhassan  Student ID: 22461566
-  Question 1
+// Name: Hafiz Alhassan | Student ID: 22461566 | Question 1
 public class WalletTest {
     public static void main(String[] args) {
         MoMoWallet ama = new MoMoWallet("Ama Mensah", "0241234567", "1234");
